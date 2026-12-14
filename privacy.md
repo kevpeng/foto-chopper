@@ -4,7 +4,7 @@ title: Foto Chopper Privacy Policy
 
 ## Foto Chopper Privacy Policy
 
-*Last updated: [DATE]*
+*Last updated: December 14, 2026*
 
 Foto Chopper helps you clean up your photo library. It works entirely on your iPhone.
 
@@ -32,7 +32,7 @@ Foto Chopper helps you clean up your photo library. It works entirely on your iP
 
 ## Foto Chopper 隱私權政策
 
-*最後更新：[DATE]*
+*最後更新：2026 年 12 月 14 日*
 
 Foto Chopper 幫你整理相簿，所有處理都在你的 iPhone 上完成。
 
