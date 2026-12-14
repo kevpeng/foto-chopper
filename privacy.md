@@ -26,7 +26,7 @@ Foto Chopper helps you clean up your photo library. It works entirely on your iP
 
 **Changes to this policy.** If this policy changes, the new version will be posted at this address with a new date.
 
-**Contact.** [SUPPORT EMAIL]
+**Contact.** [kevin.peng.build@gmail.com](mailto:kevin.peng.build@gmail.com)
 
 ---
 
@@ -54,4 +54,4 @@ Foto Chopper 幫你整理相簿，所有處理都在你的 iPhone 上完成。
 
 **政策變更。** 若本政策有變更，新版本會公布在此網址並更新日期。
 
-**聯絡方式。** [SUPPORT EMAIL]
+**聯絡方式。** [kevin.peng.build@gmail.com](mailto:kevin.peng.build@gmail.com)
