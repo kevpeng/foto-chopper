@@ -11,7 +11,7 @@ Foto Chopper is licensed to you under Apple's [Standard License Agreement (EULA)
 **Free to use.** Cleaning up similar photos is free with no limit. "All screenshots" and "All videos" include free swipes each day. You can buy more:
 
 - **100 swipes** — a one-time pack. Unused swipes don't expire.
-- **Day pass** and **Week pass** — unlimited swipes for 24 hours or 7 days from purchase. **They do not renew** and are never charged again.
+- **Day pass** and **Week pass** — unlimited swipes for 24 hours or 7 days from purchase (bought during another pass, it starts when that one ends). **They do not renew** and are never charged again.
 - **Forever** — unlimited swipes for as long as the app is available, on devices using the same Apple ID.
 
 Prices are shown in the app in your local currency before you buy. Payment is charged to your Apple ID by Apple.
@@ -37,7 +37,7 @@ Foto Chopper 依 Apple 的[標準授權合約（EULA）](https://www.apple.com/l
 **免費使用。** 整理相似照片完全免費、不限次數。「所有截圖」與「所有影片」每天有免費滑動次數，也可以購買更多：
 
 - **100 次滑動**：一次性購買，未用完的次數不會過期。
-- **一日通行證**與**一週通行證**：購買後 24 小時或 7 天內無限滑動。**不會自動續訂**，也不會再次扣款。
+- **一日通行證**與**一週通行證**：購買後 24 小時或 7 天內無限滑動（若在另一張通行證期間購買，會在前一張結束後接續開始）。**不會自動續訂**，也不會再次扣款。
 - **永久版**：在使用同一 Apple 帳號的裝置上無限滑動，期限為 App 持續提供期間。
 
 購買前，App 會以你所在地區的幣別顯示價格，款項由 Apple 向你的 Apple 帳號收取。
