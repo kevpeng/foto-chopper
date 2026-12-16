@@ -20,7 +20,7 @@ Prices are shown in the app in your local currency before you buy. Payment is ch
 
 **Refunds.** Apple handles all payments and refunds. Request one at [reportaproblem.apple.com](https://reportaproblem.apple.com). We can't issue refunds ourselves.
 
-**Your photos are your responsibility.** The app only removes photos you choose, and only when you tap Delete. They go to your Recently Deleted album, where you can recover them for 30 days. After that, iOS deletes them permanently. Please keep a backup of photos that matter. To the extent the law allows, we are not responsible for photos you delete.
+**Your photos are your responsibility.** The app only removes photos you choose, and only when you tap Delete. They go to your Recently Deleted album, where you can recover them for 30 days. After that, iOS deletes them permanently. Until then they still take up storage: space is freed only when Recently Deleted is emptied or the 30 days pass. Please keep a backup of photos that matter. To the extent the law allows, we are not responsible for photos you delete.
 
 **Changes.** We may update the app, these terms, or what's free or paid. Changes never take away a pass or Forever purchase you already bought. Updated terms are posted here with a new date.
 
@@ -46,7 +46,7 @@ Foto Chopper 依 Apple 的[標準授權合約（EULA）](https://www.apple.com/l
 
 **退款。** 所有付款與退款皆由 Apple 處理，請至 [reportaproblem.apple.com](https://reportaproblem.apple.com) 申請。我們無法自行退款。
 
-**你的照片由你負責。** App 只會移除你選擇的照片，而且只在你按下「刪除」時才會移除。照片會移到「最近刪除」相簿，30 天內都能救回，之後 iOS 會永久刪除。重要的照片請先備份。在法律允許的範圍內，我們不對你刪除的照片負責。
+**你的照片由你負責。** App 只會移除你選擇的照片，而且只在你按下「刪除」時才會移除。照片會移到「最近刪除」相簿，30 天內都能救回，之後 iOS 會永久刪除。在那之前，照片仍會佔用儲存空間：要等「最近刪除」清空或滿 30 天才會釋放。重要的照片請先備份。在法律允許的範圍內，我們不對你刪除的照片負責。
 
 **變更。** 我們可能更新 App、本條款，或調整免費與付費內容。變更不會取消你已購買的通行證或永久版。更新後的條款會公布於此並更新日期。
 
