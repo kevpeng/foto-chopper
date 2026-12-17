@@ -4,7 +4,7 @@ title: Foto Chopper Privacy Policy
 
 ## Foto Chopper Privacy Policy
 
-*Last updated: December 14, 2026*
+*Last updated: December 16, 2026*
 
 Foto Chopper helps you clean up your photo library. It works entirely on your iPhone.
 
@@ -17,6 +17,8 @@ Foto Chopper helps you clean up your photo library. It works entirely on your iP
 - If you flag a screenshot, the app adds it to an album called "Flagged screenshots".
 
 **Data stored on your device.** Your settings, the list of photos waiting to be deleted, and your cleanup stats (space freed, best shots kept) are saved only on your iPhone. Deleting the app deletes them.
+
+**Purchases.** In-app purchases are handled entirely by Apple. We never see your name, Apple ID, payment details or address. Apple tells the app only which items your Apple ID has bought, so it can unlock them and restore them on your other devices. Your free swipe count and pass end time are stored on your iPhone. We may see anonymous sales totals from Apple, not who bought what.
 
 **Notifications.** If you turn on the weekly reminder, it is a local notification scheduled on your iPhone. Nothing is sent to a server.
 
@@ -32,7 +34,7 @@ Foto Chopper helps you clean up your photo library. It works entirely on your iP
 
 ## Foto Chopper 隱私權政策
 
-*最後更新：2026 年 12 月 14 日*
+*最後更新：2026 年 12 月 16 日*
 
 Foto Chopper 幫你整理相簿，所有處理都在你的 iPhone 上完成。
 
@@ -45,6 +47,8 @@ Foto Chopper 幫你整理相簿，所有處理都在你的 iPhone 上完成。
 - 標記截圖時，App 會把它加入名為「已標記的截圖」的相簿。
 
 **儲存在裝置上的資料。** 你的設定、待刪除清單和清理統計（釋放的空間、保留的最佳照片）只存在你的 iPhone 上。刪除 App 就會一併刪除。
+
+**購買。** App 內購買完全由 Apple 處理。我們看不到你的姓名、Apple 帳號、付款資料或地址。Apple 只會告訴 App 你的 Apple 帳號買了哪些項目，以便解鎖並在你的其他裝置上回復購買。免費滑動次數與通行證到期時間只存在你的 iPhone 上。我們從 Apple 只會看到匿名的銷售總數，不會知道誰買了什麼。
 
 **通知。** 若開啟每週提醒，這是排程在 iPhone 上的本機通知，不會傳送到任何伺服器。
 
